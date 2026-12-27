@@ -75,8 +75,9 @@ bool Abdrd110PluginEngine::bootstrapWorkspaceAndMountBank()
     if (const char* envPath = std::getenv("ABDRD110_BANK_PATH"))
         if (*envPath && std::filesystem::exists(envPath) && mountBankFromFile(envPath)) return true;
     static constexpr const char* kDevFallbacks[] = {
-        "D:/desarrollos/ABDSynths/WORKING FOLDER/ABDSynths/ABDRD110/Banks/Factory/Roland_D110_V110.abdbank",
-        "D:/desarrollos/ABDSynths/ABDMCX0X/WebUI/dist/banks/PENDING/Roland_D110_V110.abdbank",
+        "FactoryBanks/ABDRD110/Roland_D110_V110.abdbank",
+        "Roland_D110_V110.abdbank",
+        "../Roland_D110_V110.abdbank",
     };
     for (const char* p : kDevFallbacks)
         if (std::filesystem::exists(p) && mountBankFromFile(p)) return true;
