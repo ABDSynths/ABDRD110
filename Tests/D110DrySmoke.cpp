@@ -101,7 +101,7 @@ int main()
     check(hzBase > 50.0 && hzPb > hzBase * 1.45 && hzPb < hzBase * 1.55, "Pitch Bend +7st survives per-block setTransportContext (BUG-5)");
 
     const std::string stateJson = plugin.serializeStateJson();
-    check(stateJson.find("la50_synth") != std::string::npos && plugin.deserializeStateJson(stateJson), "State JSON round-trip succeeds");
+    check(stateJson.find("d110_synth") != std::string::npos && plugin.deserializeStateJson(stateJson), "State JSON round-trip succeeds");
 
     // Canonical *Json RPC contract
     const std::string rpcPresets = plugin.handleCustomBridgeCall("getFactoryPresets", "");
@@ -121,7 +121,7 @@ int main()
     check(rpcBank.find("\"presetCount\":192") != std::string::npos, "RPC getBankStatus reports presetCount 192");
     check(rpcTelemetry.find("\"peakL\":") != std::string::npos && rpcTelemetry.find("\"peakR\":") != std::string::npos,
           "RPC getTelemetryJson returns peak telemetry");
-    check(rpcState.find("\"typeId\":\"la50_synth\"") != std::string::npos, "RPC getStateJson returns la50_synth state");
+    check(rpcState.find("\"typeId\":\"d110_synth\"") != std::string::npos, "RPC getStateJson returns d110_synth state");
     check(rpcUnknown == "{\"ok\":false,\"error\":\"unknown_method\"}", "RPC unknown method returns canonical error");
 
     std::printf("ABDRD110_DrySmoke: %d passed, %d failed\n", passed, failed);
