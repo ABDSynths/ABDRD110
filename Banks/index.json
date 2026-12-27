@@ -5,7 +5,10 @@
     "filename": "D110_Preset_A.syx",
     "author": "Roland D-110 v1.10",
     "description": "64 timbres ROM Preset Bank A (A11–A88).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "63cda5f97b66a15ea70f255319e8a4348f004440e2ff21fb276e0c54f7a26063",
+    "origin": "Roland D-110 v1.10"
   },
   {
     "id": "d110_preset_b",
@@ -13,7 +16,10 @@
     "filename": "D110_Preset_B.syx",
     "author": "Roland D-110 v1.10",
     "description": "64 timbres ROM Preset Bank B (B11–B88).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "e96c15eb37d0bf4b932db73f2839bdac9c7f29870dad50e3f3c26c5f551fc5aa",
+    "origin": "Roland D-110 v1.10"
   },
   {
     "id": "d110_internal",
@@ -21,7 +27,10 @@
     "filename": "D110_Internal.syx",
     "author": "Roland D-110 v1.10",
     "description": "64 timbres internos de fábrica (i11–i88).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "2e93d46ab76ed42bf1e55cdb92fc99d9317e77f8e843e3acc5bd3d4697aa44a2",
+    "origin": "Roland D-110 v1.10"
   },
   {
     "id": "d10_factory",
@@ -29,7 +38,10 @@
     "filename": "D10_Factory.syx",
     "author": "Roland D-10",
     "description": "Banco de fábrica oficial Roland D-10 (64 timbres).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 43640,
+    "sha256": "ba0ca7b3802a698f45a24037c702b0509c118ce2a7c99f88487e8461a9165bb1",
+    "origin": "Roland D-10"
   },
   {
     "id": "d20_factory",
@@ -37,7 +49,10 @@
     "filename": "D20_Factory.syx",
     "author": "Roland D-20",
     "description": "Banco de fábrica oficial Roland D-20 (64 timbres).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 43640,
+    "sha256": "94af43254c1d0aa5fee15d3250d971d7b4cebcc7eb2c58d4c114b7e1a8c8e1ab",
+    "origin": "Roland D-20"
   },
   {
     "id": "d10_bocb",
@@ -45,7 +60,10 @@
     "filename": "BOCB-D10.SYX",
     "author": "Christian Baum",
     "description": "Selección clásica de 64 timbres D-10/D-110.",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 43640,
+    "sha256": "9e38d6ffe04519b8cc3ed8515125c1a81f28d01163cd627f20fe9acd458358c7",
+    "origin": "Christian Baum"
   },
   {
     "id": "d10_boi",
@@ -53,7 +71,10 @@
     "filename": "Boi-d10.syx",
     "author": "Community",
     "description": "Colección histórica Best of Internet (64 timbres).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 43640,
+    "sha256": "679760f87cb7ae794b2b9c5546d4f949bb5baf0eb7b8effa89cca1518d5529c2",
+    "origin": "Community"
   },
   {
     "id": "d10_netmix1",
@@ -61,7 +82,10 @@
     "filename": "d10ntmx1.SYX",
     "author": "Netmix",
     "description": "Selección Netmix Vol. 1 (64 timbres).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 23142,
+    "sha256": "758d87e2744675f588d746ba9790bf671156c05a54da152eacad3500dae2e73a",
+    "origin": "Netmix"
   },
   {
     "id": "d10_netmix2",
@@ -69,7 +93,10 @@
     "filename": "d10ntmx2.SYX",
     "author": "Netmix",
     "description": "Selección Netmix Vol. 2 (64 timbres).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 23142,
+    "sha256": "a247c13b067158c4597d51e06ae8bff20d88e4815da623243e51953e191414d9",
+    "origin": "Netmix"
   },
   {
     "id": "d110_bank1",
@@ -77,7 +104,10 @@
     "filename": "Bank_1.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #1 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "b372b98946a4c92ad4e4d303326432a836881df6b847f411ea2c45485b3ed620",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank2",
@@ -85,7 +115,10 @@
     "filename": "Bank_2.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #2 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "1a32aded280cd413d0ca517617753c725a784f4137d867492a71a7631752b352",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank3",
@@ -93,7 +126,10 @@
     "filename": "Bank_3.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #3 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "daf57a205c82f9a494f62df8544a0f39481d0be9ca994f0a002710905e58d7c6",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank4",
@@ -101,7 +137,10 @@
     "filename": "Bank_4.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #4 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "6f0896d564c1e9b2e7e6261e75322edacb0c58ccbb76c3a0398d5e8a104d2c9b",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank5",
@@ -109,7 +148,10 @@
     "filename": "Bank_5.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #5 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "517d822a9ad70b0ac0d97efe40e954e07b93f5eeb1399ea78dfb3e95c88bc1fa",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank6",
@@ -117,7 +159,10 @@
     "filename": "Bank_6.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #6 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "78290edac4c735648df375fee3a6be53746e9a993a62bcadaf9c4c63c2780afc",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank7",
@@ -125,7 +170,10 @@
     "filename": "Bank_7.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #7 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "d1770634e6c7c021c69da3f1fddbff8f6d2ae9d71e6ee31090f174a6c09a71c2",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank8",
@@ -133,7 +181,10 @@
     "filename": "Bank_8.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #8 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "030637b0bb3d4ba973db16bbb24107e446f8c2d5605b7d40b6c873736193023a",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank9",
@@ -141,7 +192,10 @@
     "filename": "Bank_9.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #9 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "1caf558e49a308640d5160fb899a64feb645bbcdeac158f55ac5f8b05a22d527",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_bank10",
@@ -149,7 +203,10 @@
     "filename": "Bank_10.syx",
     "author": "Roland / User",
     "description": "Banco de expansión #10 (64 timbres LA32).",
-    "count": 64
+    "count": 64,
+    "sizeBytes": 16384,
+    "sha256": "a297c42a945545b4c5108a212040a8219147c9d2b5c89be63d940a06ae792182",
+    "origin": "Roland / User"
   },
   {
     "id": "d110_busbank1",
@@ -157,7 +214,10 @@
     "filename": "BUSBANK1.SYX",
     "author": "Community",
     "description": "Banco doble BusBank #1 (128 timbres LA32).",
-    "count": 128
+    "count": 128,
+    "sizeBytes": 40166,
+    "sha256": "7e4f464e218574988f141c4d3e7717a10c598b4a888376f80205f70b5ac376db",
+    "origin": "Community"
   },
   {
     "id": "d110_busbank2",
@@ -165,7 +225,10 @@
     "filename": "BUSBANK2.SYX",
     "author": "Community",
     "description": "Banco doble BusBank #2 (128 timbres LA32).",
-    "count": 128
+    "count": 128,
+    "sizeBytes": 40166,
+    "sha256": "dc5b9db55fe4240503ae4d49091aeba9ce45a61defef757640ce5f9c587cd591",
+    "origin": "Community"
   },
   {
     "id": "d110_busbank3",
@@ -173,6 +236,9 @@
     "filename": "BUSBANK3.SYX",
     "author": "Community",
     "description": "Banco doble BusBank #3 (128 timbres LA32).",
-    "count": 128
+    "count": 128,
+    "sizeBytes": 40166,
+    "sha256": "fa5078d8721404f1ec3d6fafbdb8c3db4aeffd65b89b697d75e243c5c11b6243",
+    "origin": "Community"
   }
 ]

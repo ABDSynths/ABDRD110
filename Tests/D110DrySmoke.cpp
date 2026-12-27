@@ -1,4 +1,5 @@
 #include "../Source/Plugin/D110PluginAdapter.h"
+#include "Testing/BankCheckHelper.h"
 
 #include <cmath>
 #include <cstdio>
@@ -23,9 +24,10 @@ int main()
 
     plugin.prepare(48000.0, 256);
 
-    const std::string bankPath = ABDRD110_TEST_BANK_PATH;
-    check(std::filesystem::exists(bankPath), "Roland_D110_V110.abdbank exists");
-    check(plugin.mountBankFromFile(bankPath) && plugin.isBankMounted(), "Mounts Roland_D110_V110.abdbank");
+    const std::string bankPath = abd::testing::resolveWorkspaceBankPath("ABDRD110", "Roland_D110_V110.abdbank", ABDRD110_TEST_BANK_PATH);
+    check(abd::testing::requireBankFile(bankPath, "abdrd110", "ABDRD110", "Roland_D110_V110.abdbank", false),
+          "Roland_D110_V110.abdbank exists");
+    check(!bankPath.empty() && plugin.mountBankFromFile(bankPath) && plugin.isBankMounted(), "Mounts Roland_D110_V110.abdbank");
     check(plugin.mountedWaveCount() >= 128u, "Mounted >= 128 D-110 PCM waves");
     std::printf("[INFO] Mounted wave count: %zu\n", plugin.mountedWaveCount());
 
