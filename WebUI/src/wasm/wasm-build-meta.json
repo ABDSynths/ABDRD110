@@ -2,7 +2,7 @@
   "schema": "abd.wasmBuildMeta.v1",
   "productId": "abdrd110",
   "wasmFile": "WebUI/src/wasm/abdrd110_dsp.wasm",
-  "wasmSha256": "b171d181e74ee20f30930709157af8f92434380815916b78a8e0d46266dd39db",
-  "dspSourcesSha256": "d2c19f4a6e52079d0fda88458c1f7eb6126f1c38cb9ab7f431ff6c16c7df0de2",
-  "sharedCommit": "9b622e11"
+  "wasmSha256": "cd1cc2d45ae97305da7cf60362495835a6eb2c158a6ac8e191e773e49b0fc3cb",
+  "dspSourcesSha256": "ba27a5598677c20a3e2630465400d4b1b08329fc472eea54fd80972bb38ccb12",
+  "sharedCommit": "3e66d293"
 }
