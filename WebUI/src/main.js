@@ -23,7 +23,7 @@ export function mountStandaloneD110(rootEl, options = {}) {
     parameters: PARAMETERS_SPEC.parameters,
     i18n,
     maxVoices: 32,
-    aboutRepo: 'ajabadia/ABDRD110',
+    aboutRepo: 'ABDSynths/ABDRD110',
     aboutVersion: '0.1.0',
     aboutImageSrc: './assets/models/roland-d110.webp',
     keyboardSpecs: {
